@@ -62,14 +62,14 @@ import mne
 # =============================================================================
 
 # --- Folders: edit these two lines for your computer -------------------------
-RAW_DIR = Path(r"C:\Users\Proprio\Desktop\RAW")                # .vhdr/.vmrk/.eeg, never modified
+RAW_DIR = Path(r"C:\Users\Proprio\Desktop\")                # .vhdr/.vmrk/.eeg, never modified
 OUTPUT_DIR = Path(r"C:\Users\Proprio\Documents\EEG_AE22_MNE")   # everything the pipeline produces
 
-PARTICIPANTS = [f"Yanick_AE22_{i:04d}" for i in range(1, 17)]
+PARTICIPANTS = [f"XXX" for i in range(1, 17)]
 
 # Participants excluded from the ANALYSES. They are still preprocessed (nothing is
 # skipped), but they are flagged in the log and left out of the Methods statistics.
-EXCLUDED = {"Yanick_AE22_0004": "skipped the affective ratings"}
+EXCLUDED = {"XXX": "skipped the affective ratings"}
 
 
 # =============================================================================
