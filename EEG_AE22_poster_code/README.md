@@ -4,7 +4,6 @@ Analysis code for the poster **« Raisonnement abstrait et émotions : utilisati
 temps-fréquence EEG »** (Pier-Alexandre Rioux, Yanic Leblanc-Sirois, Philip Jackson and Isabelle Blanchette;
 School of Psychology, Université Laval, and CERVO Brain Research Centre, Québec, Canada).
 
-The data come from the analogical reasoning task (AE22) of Leblanc-Sirois, Gélinas and Blanchette (2021).
 This repository contains **code only**. It shows every step from the raw EEG to the poster figures:
 preprocessing, time-frequency transform, multivariate analyses, statistics and figures.
 
